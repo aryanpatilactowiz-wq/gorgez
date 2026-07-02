@@ -1,0 +1,49 @@
+{
+    "item_title": "Gorgez 6720",
+    "collection_name": "DropDedGorgez",
+    "owner_username": "Crypto-Czar51",
+    "token_number": "6720",
+    "market_data": {
+        "top_offer": 0.0356,
+        "collection_floor": 0.0398,
+        "rarity_rank": 7560,
+        "last_sale_price": 0.03479893617021,
+        "buy_now_price_eth": 0.0398,
+        "buy_now_price_usd": 62.418738000000005,
+        "listing_expiration": null
+    },
+    "traits": [
+        {
+            "trait_type": "Background",
+            "value": "Soft Blue",
+            "count": 987,
+            "percentage": 0.11,
+            "floor_price": 0.04
+        },
+        {
+            "trait_type": "Bones",
+            "value": "Tilsit",
+            "count": 213,
+            "percentage": 0.02,
+            "floor_price": 0.045
+        },
+        {
+            "trait_type": "Hat and Hair",
+            "value": "Fro Brown",
+            "count": 186,
+            "percentage": 0.02,
+            "floor_price": 0.042
+        }
+    ],
+    "about": {
+        "description": "Drop Ded Gorgez is an original NFT collection of 8,888 unique beings, forged through a ritual of chaos and order.\nA celebration of art, identity, and world-building where each Gorgez plays a role in the evolving universe of Los Gorgez.",
+        "creator_username": "DropDedGorgez"
+    },
+    "blockchain_details": {
+        "contract_address": "0x9c51a3cb5094b26aa1dcb380f3dc7e1a7c681c2d",
+        "token_id": "6720",
+        "token_standard": "ERC721",
+        "chain": "Ethereum",
+        "metadata_status": "CENTRALIZED"
+    }
+}
